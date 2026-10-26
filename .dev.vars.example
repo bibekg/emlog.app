@@ -1,0 +1,9 @@
+# Copy to .dev.vars for local dev. Never commit .dev.vars.
+# Comma-separated; exactly the two authors.
+ALLOWED_EMAILS=you@example.com,partner@example.com
+# Optional locally. Emails go to the dev outbox (/app/dev/outbox) unless this is set and EMAIL_MODE isn't "console".
+RESEND_API_KEY=
+# Write emails to the dev outbox instead of sending them.
+EMAIL_MODE=console
+# One-click sign-in as either author, plus the dev outbox. Only honoured on localhost.
+DEV_MODE=true
